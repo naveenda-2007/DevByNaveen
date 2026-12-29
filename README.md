@@ -31,5 +31,4 @@ B.Tech – Information Technology
 ## Project Module
 Week 1 – Personal Portfolio Website
 
----
 *Building, learning, and growing through technology.*
